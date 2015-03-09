@@ -1,2 +1,1 @@
-* [Create Linq Query from XML](https://github.com/gporte/Gp.QueryToolbox/wiki/1.Create-Linq-Query-from-XML-:)
-* [Create Linq Query from code](https://github.com/gporte/Gp.QueryToolbox/wiki/2.Create-Linq-Query-from-code)
+Query Toolbox by Guillaume Porte
